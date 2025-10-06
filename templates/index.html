@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Performance Predictor</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <script src="{{ url_for('static', filename='script.js') }}" defer></script>
+</head>
+<body>
+    <h1>Classificatore Performance Studente</h1>
+    <form id="predictionForm">
+        <label>Age: <input type="number" step="any" id="Age" name="Age" required></label><br>
+        <label>Gender:
+            <select id="Gender" name="Gender" required>
+                <option>Male</option>
+                <option>Female</option>
+                <option>Other</option>
+            </select>
+        </label><br>
+        <label>Grade_Level: <input type="text" id="Grade_Level" name="Grade_Level" required></label><br>
+        <label>Strength_Score: <input type="number" step="any" id="Strength_Score" name="Strength_Score" required></label><br>
+        <label>Endurance_Score: <input type="number" step="any" id="Endurance_Score" name="Endurance_Score" required></label><br>
+        <label>Flexibility_Score: <input type="number" step="any" id="Flexibility_Score" name="Flexibility_Score" required></label><br>
+        <label>Speed_Agility_Score: <input type="number" step="any" id="Speed_Agility_Score" name="Speed_Agility_Score" required></label><br>
+        <label>BMI: <input type="number" step="any" id="BMI" name="BMI" required></label><br>
+        <label>Health_Fitness_Knowledge_Score: <input type="number" step="any" id="Health_Fitness_Knowledge_Score" name="Health_Fitness_Knowledge_Score" required></label><br>
+        <label>Skills_Score: <input type="number" step="any" id="Skills_Score" name="Skills_Score" required></label><br>
+        <label>Class_Participation_Level:
+            <select id="Class_Participation_Level" name="Class_Participation_Level" required>
+                <option>Low</option>
+                <option>Medium</option>
+                <option>High</option>
+            </select>
+        </label><br>
+        <label>Attendance_Rate: <input type="number" step="any" id="Attendance_Rate" name="Attendance_Rate" required></label><br>
+        <label>Motivation_Level:
+            <select id="Motivation_Level" name="Motivation_Level" required>
+                <option>Low</option>
+                <option>Medium</option>
+                <option>High</option>
+            </select>
+        </label><br>
+        <label>Overall_PE_Performance_Score: <input type="number" step="any" id="Overall_PE_Performance_Score" name="Overall_PE_Performance_Score" required></label><br>
+        <label>Improvement_Rate: <input type="number" step="any" id="Improvement_Rate" name="Improvement_Rate" required></label><br>
+        <label>Final_Grade: <input type="text" id="Final_Grade" name="Final_Grade" required></label><br>
+        <label>Previous_Semester_PE_Grade: <input type="text" id="Previous_Semester_PE_Grade" name="Previous_Semester_PE_Grade" required></label><br>
+        <label>Hours_Physical_Activity_Per_Week: <input type="number" step="any" id="Hours_Physical_Activity_Per_Week" name="Hours_Physical_Activity_Per_Week" required></label><br>
+        <button type="submit">Predici Performance</button>
+    </form>
+
+    <div id="result"></div>
+</body>
+</html>
